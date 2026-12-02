@@ -1,0 +1,41 @@
+{
+  "A. MVP 3 特征": {
+    "truth_pairs": 20,
+    "candidate_rows": 42,
+    "hit_rows": 20,
+    "precision": 0.476,
+    "recall": 1.0,
+    "top3_recall": 1.0,
+    "high_band_rows": 24,
+    "high_band_false": 4,
+    "precision_high": 0.833,
+    "false_alarm_in_high": 0.167,
+    "truth_lost_without_candidate": 0
+  },
+  "B. 完整版 5 特征": {
+    "truth_pairs": 20,
+    "candidate_rows": 50,
+    "hit_rows": 20,
+    "precision": 0.4,
+    "recall": 1.0,
+    "top3_recall": 1.0,
+    "high_band_rows": 22,
+    "high_band_false": 2,
+    "precision_high": 0.909,
+    "false_alarm_in_high": 0.091,
+    "truth_lost_without_candidate": 0
+  },
+  "C. 完整版 + A.4 覆盖层": {
+    "truth_pairs": 20,
+    "candidate_rows": 50,
+    "hit_rows": 20,
+    "precision": 0.4,
+    "recall": 1.0,
+    "top3_recall": 1.0,
+    "high_band_rows": 22,
+    "high_band_false": 2,
+    "precision_high": 0.909,
+    "false_alarm_in_high": 0.091,
+    "truth_lost_without_candidate": 0
+  }
+}

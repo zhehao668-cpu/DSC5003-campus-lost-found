@@ -1,0 +1,22 @@
+{
+  "rows": 12000,
+  "sqlite": "3.53.1",
+  "python": "3.12.14",
+  "repetitions": 100,
+  "method": "5 warmups, same connection, median and nearest-rank p95; read query only; no matching benchmark",
+  "with_index": {
+    "median_ms": 0.3695,
+    "p95_ms": 0.4136
+  },
+  "without_item_indexes": {
+    "median_ms": 4.594,
+    "p95_ms": 5.6681
+  },
+  "plan_with_index": [
+    "SEARCH item USING INDEX idx_item_window (item_type=? AND category_id=? AND status=? AND event_date>? AND event_date<?)"
+  ],
+  "plan_without_item_indexes": [
+    "SCAN item",
+    "USE TEMP B-TREE FOR ORDER BY"
+  ]
+}

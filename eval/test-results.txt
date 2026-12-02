@@ -1,0 +1,29 @@
+test_claim_and_audit (test_final.DatabaseTests.test_claim_and_audit) ... ok
+test_claim_approval (test_final.DatabaseTests.test_claim_approval) ... ok
+test_close_authorization (test_final.DatabaseTests.test_close_authorization) ... ok
+test_color_alias_and_neutral (test_final.DatabaseTests.test_color_alias_and_neutral) ... ok
+test_coverage_cannot_override_late_rule (test_final.DatabaseTests.test_coverage_cannot_override_late_rule) ... ok
+test_decisions_survive_recompute (test_final.DatabaseTests.test_decisions_survive_recompute) ... ok
+test_double_claim_constraint (test_final.DatabaseTests.test_double_claim_constraint) ... ok
+test_found_triggers_matching (test_final.DatabaseTests.test_found_triggers_matching) ... ok
+test_only_owner_can_apply (test_final.DatabaseTests.test_only_owner_can_apply) ... ok
+test_pagination_filters_and_injection (test_final.DatabaseTests.test_pagination_filters_and_injection) ... ok
+test_password_session (test_final.DatabaseTests.test_password_session) ... ok
+test_recompute_expires_old_candidates (test_final.DatabaseTests.test_recompute_expires_old_candidates) ... ok
+test_rejected_cannot_be_claimed (test_final.DatabaseTests.test_rejected_cannot_be_claimed) ... ok
+test_sibling_categories (test_final.DatabaseTests.test_sibling_categories) ... ok
+test_validation (test_final.DatabaseTests.test_validation) ... ok
+test_admin_export (test_final.HTTPTests.test_admin_export) ... ok
+test_bad_id (test_final.HTTPTests.test_bad_id) ... ok
+test_csrf (test_final.HTTPTests.test_csrf) ... ok
+test_invalid_registration (test_final.HTTPTests.test_invalid_registration) ... ok
+test_logout (test_final.HTTPTests.test_logout) ... ok
+test_missing_record (test_final.HTTPTests.test_missing_record) ... ok
+test_public_pages (test_final.HTTPTests.test_public_pages) ... ok
+test_student_cannot_admin (test_final.HTTPTests.test_student_cannot_admin) ... ok
+test_unauthenticated_mutation (test_final.HTTPTests.test_unauthenticated_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 5.422s
+
+OK
