@@ -1,5 +1,7 @@
 # 归物 Campus Lost and Found
 
+> GitHub 仓库：<https://github.com/zhehao668-cpu/DSC5003-campus-lost-found>
+
 DSC5003 Track 1 可运行交付版本。Python 标准库后端、SQLite 数据库、响应式 HTML 页面；运行应用不需要 pip 安装包。所有演示数据是脚本合成，不含真实校园个人信息。
 
 ## 快速运行
